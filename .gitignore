@@ -1,0 +1,7 @@
+# Local environment and data the notebooks download
+.venv/
+venv/
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc

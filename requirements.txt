@@ -1,0 +1,18 @@
+# Verified with Python 3.12. These notebooks do not need a GPU.
+# The +cpu builds come from the PyTorch wheel index; Jupyter and NumPy
+# come from PyPI, so both indexes are required.
+#
+# PySyft is omitted on purpose. Sections 2–4 and the PATE analysis import
+# call the 2019 API (TorchHook, VirtualWorker, .share, KerasHook).
+# Current syft does not provide it. syft==0.2.9, the last release that
+# does, pins torch~=1.4.0 and numpy~=1.18.1 and does not install on
+# Python 3.12.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+numpy==2.5.4
+jupyter==1.1.1
+nbclient==0.11.0
+ipykernel==7.4.0
